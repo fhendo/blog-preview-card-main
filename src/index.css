@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('/fonts/Figtree-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('/fonts/Figtree-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@theme {
+  --color-yellow: hsl(47, 88%, 63%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-gray-500: hsl(0, 0%, 42%);
+  --color-gray-950: hsl(0, 0%, 7%);
+};
+
+.statusBadge {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+p {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+p.published {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+p.autor {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+h1 {
+  font-family: 'Figtree', sans-serif;
+  font-weight: 800;
+}
+
